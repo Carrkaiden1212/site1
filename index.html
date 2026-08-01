@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Liberty Cipher — Stage 1</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../shared/styles.css" />
+  </head>
+  <body data-site="site1">
+    <main class="shell">
+      <p class="step-tag" id="tag">Stage 01 — ERLC</p>
+      <p class="hint" id="progress" style="margin-top: 0">Q1 / 5</p>
+      <h1 class="brand" id="brand">Liberty Cipher</h1>
+      <h2 class="headline" id="headline">Loading…</h2>
+      <p class="lede" id="lede"></p>
+      <div class="panel">
+        <form id="puzzle-form" autocomplete="off">
+          <label for="answer">Clearance</label>
+          <div class="field-row">
+            <input
+              id="answer"
+              name="answer"
+              type="text"
+              maxlength="40"
+              placeholder="No soft answers"
+              required
+              autofocus
+            />
+            <button type="submit">Transmit</button>
+          </div>
+          <p id="feedback" class="feedback" aria-live="polite"></p>
+        </form>
+        <div id="reward" hidden>
+          <div class="prize">
+            <p class="prize-text">
+              DM <span class="handle">carrkaiden1212</span> on Discord for 150
+              Robux!
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="../shared/puzzle.js"></script>
+  </body>
+</html>
